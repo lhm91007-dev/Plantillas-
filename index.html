@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paquete de Plantillas - Currículum Web Interactivo</title>
+  <style>
+    /* ======== ESTILO GLOBAL ======== */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+      border-radius: 10px;
+      margin-bottom: 40px;
+    }
+    h1, h2, h3 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .card {
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    /* ======== PLANTILLA MINIMALISTA ======== */
+    .minimalista {
+      background: #f5f5f5;
+      color: #333;
+      font-family: 'Montserrat', sans-serif;
+    }
+    .minimalista h1 {
+      color: #0077b6;
+    }
+    .minimalista .card {
+      background: #fff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      color: #333;
+    }
+    .minimalista a {
+      color: #0077b6;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* ======== PLANTILLA CORPORATIVA ======== */
+    .corporativa {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      font-family: 'Merriweather', serif;
+    }
+    .corporativa h1 {
+      color: #ffd700;
+    }
+    .corporativa .card {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid #ffd700;
+    }
+    .corporativa a {
+      color: #ffd700;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* ======== PLANTILLA CREATIVA ======== */
+    .creativa {
+      background: linear-gradient(135deg, #3a0ca3, #7209b7, #f72585);
+      font-family: 'Raleway', sans-serif;
+    }
+    .creativa h1 {
+      color: #ffb703;
+      text-shadow: 0 0 10px #fff;
+    }
+    .creativa .card {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(5px);
+      border: 1px solid rgba(255,255,255,0.3);
+    }
+    .creativa a {
+      color: #ffb703;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* ======== BOTONES ======== */
+    .boton {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 5px;
+      font-weight: bold;
+      text-decoration: none;
+      margin: 10px;
+      transition: 0.3s;
+    }
+    .minimalista .boton { background: #0077b6; color: #fff; }
+    .corporativa .boton { background: #ffd700; color: #000; }
+    .creativa .boton { background: #ffb703; color: #000; }
+    .boton:hover { opacity: 0.8; }
+  </style>
+</head>
+<body>
+
+  <!-- ======== PLANTILLA MINIMALISTA ======== -->
+  <section class="minimalista">
+    <h1>Andrea Vargas</h1>
+    <h2>Analista de Datos</h2>
+    <div class="card">
+      <h3>Sobre mí</h3>
+      <p>Profesional en análisis de datos con enfoque en visualización y automatización de procesos. Apasionada por transformar información en decisiones estratégicas.</p>
+    </div>
+    <div class="card">
+      <h3>Experiencia</h3>
+      <p><strong>Analista de Datos</strong> – DataCorp (2023–2026)</p>
+      <p><strong>Asistente de BI</strong> – Insight Analytics (2021–2023)</p>
+    </div>
+    <div class="card">
+      <h3>Educación</h3>
+      <p><strong>Licenciatura en Estadística</strong> – Universidad Nacional</p>
+    </div>
+    <a href="#" class="boton">Ver Portafolio</a>
+    <a href="#" class="boton">Contacto</a>
+  </section>
+
+  <!-- ======== PLANTILLA CORPORATIVA ======== -->
+  <section class="corporativa">
+    <h1>Carlos Méndez</h1>
+    <h2>Gerente de Proyectos</h2>
+    <div class="card">
+      <h3>Sobre mí</h3>
+      <p>Gestor de proyectos con más de 10 años de experiencia en liderazgo de equipos multidisciplinarios y desarrollo de estrategias corporativas.</p>
+    </div>
+    <div class="card">
+      <h3>Experiencia</h3>
+      <p><strong>Gerente de Proyectos</strong> – GlobalTech (2018–2026)</p>
+      <p><strong>Coordinador de Operaciones</strong> – Innovate Group (2014–2018)</p>
+    </div>
+    <div class="card">
+      <h3>Educación</h3>
+      <p><strong>Maestría en Administración de Empresas</strong> – INCAE Business School</p>
+    </div>
+    <a href="#" class="boton">Ver Portafolio</a>
+    <a href="#" class="boton">Contacto</a>
+  </section>
+
+  <!-- ======== PLANTILLA CREATIVA ======== -->
+  <section class="creativa">
+    <h1>María Fernanda López</h1>
+    <h2>Diseñadora UX/UI</h2>
+    <div class="card">
+      <h3>Sobre mí</h3>
+      <p>Diseñadora UX/UI enfocada en crear experiencias digitales memorables. Combino creatividad y funcionalidad para lograr interfaces intuitivas y atractivas.</p>
+    </div>
+    <div class="card">
+      <h3>Experiencia</h3>
+      <p><strong>Diseñadora UX/UI</strong> – Creativa Studio (2022–2026)</p>
+      <p><strong>Diseñadora Gráfica</strong> – Agencia Visual (2019–2022)</p>
+    </div>
+    <div class="card">
+      <h3>Educación</h3>
+      <p><strong>Licenciatura en Diseño Gráfico</strong> – Universidad de Costa Rica</p>
+      <p><strong>Curso de UX/UI</strong> – Platzi Academy</p>
+    </div>
+    <a href="#" class="boton">Ver Portafolio</a>
+    <a href="#" class="boton">Contacto</a>
+  </section>
+
+</body>
+</html>
